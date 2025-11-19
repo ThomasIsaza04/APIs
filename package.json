@@ -1,0 +1,26 @@
+{
+  "name": "op-proyect-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start" :"node src/index.js",
+    "test": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThomasIsaza04/OP-PROYECT-APi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ThomasIsaza04/OP-PROYECT-APi/issues"
+  },
+  "homepage": "https://github.com/ThomasIsaza04/OP-PROYECT-APi#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
